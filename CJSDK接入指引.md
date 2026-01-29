@@ -54,7 +54,7 @@ CJCore不直接对接业务层，因此省略
 
 [客服pod CJService的使用方法](CJService的使用方法)
 
-## 多语言支持
+## 5、多语言支持
 目前SDK仅支持简体中文和英文。如还需支持其他语言，可联系我方。
 同时上层App应用内的info.plist文件中CFBundleLocalizations必须添加相应的语言支持
 
@@ -67,5 +67,13 @@ CJCore不直接对接业务层，因此省略
 </array>
 ```
 
-## 调试打印输出
-
+## 6、调试打印输出
+CJCore的初始化方法，有一个配置参数，可以关闭/开启SDK日志输出：
+```
+ public static func register(appkey: String,
+                                appSecret: String,
+                                environment: CJEnvironment = .production,
+                                delegate: CJAppInitializationDelegate? = nil,
+                                logLevel: DDLogLevel = .app)
+```
+这里的logLevel参数如果传.off，可关闭SDK的日志输出。
