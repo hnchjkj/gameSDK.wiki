@@ -66,4 +66,49 @@
 	</array>
 ```
 2.下载 GoogleService-Info.plist 拖到项目中
-## 二、CJAuth 初始化
+## 二、CJAuth使用
+```
+ 1、初始化CJAuth
+ func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
+        // Override point for customization after application launch.
+        try? CJAppCore.register(appkey: "APP-0f2c7e4c-509b7642", appSecret: "5ee12d2645d34f2630cc0abe363302c6", environment: .sandbox)
+        /// 如果设置成true的话setUp则必须放在didFinishLaunchingWithOptions 方法里面
+        CJAppAuth.setup(showLoginAfterInitialization: false)
+        ///设置代理-也可以在自己的单例或者类中去遵循该协议
+        CJAppAuth.shared.delegate = self
+        return true
+    }
+2、需要配置以下方法
+    func application(_ app: UIApplication, open url: URL, options: [UIApplication.OpenURLOptionsKey: Any] = [:]) -> Bool {
+        print("options:\(options)")
+        _ = CJAppAuth.shared.application(app, open: url, options: options)
+        return true
+    }
+
+    func application(_ application: UIApplication, continue userActivity: NSUserActivity, restorationHandler: @escaping ([any UIUserActivityRestoring]?) -> Void) -> Bool {
+        _ = CJAppAuth.shared.application(application, continue: userActivity, restorationHandler: restorationHandler)
+        return true
+    }
+3、协议回调监听如示例所示：
+extension AppDelegate: CJAuthResultDelegate {
+    func accountCancellationSuccess() {
+        CJLogger.logVerbose("实现自己的业务逻辑")
+    }
+
+    func loginFailure(reason: String) {
+        CJLogger.logVerbose("登录失败:\(reason)")
+    }
+
+    func loginSuccess(result: CJAuth.CJAuthResult) {
+        CJLogger.logVerbose("登录成功:头像- \(result.avatar) \n昵称- \(result.nickname) \n用户ID:\(result.userId) \n令牌:\(result.token)")
+    }
+
+    func logoutSuccess() {
+        CJLogger.logVerbose("登出成功")
+    }
+
+    func logoutFailure() {
+        CJLogger.logVerbose("登出失败")
+    }
+}
+```
