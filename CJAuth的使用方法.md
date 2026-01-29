@@ -114,4 +114,8 @@ extension AppDelegate: CJAuthResultDelegate {
 ```
 ## 三、登录弹出并调用第三方登录方式，登录弹窗方式为**Present**
 1、如果在setup方法没有设置showLoginAfterInitialization = true,则需要主动去调用showLoginController()来弹出登录页面
+```
+CJAppAuth.shared.showLoginController()
+```
 2、如果不依赖登录页也可以自定义页面去实现页面并调用对应的登录方法
+
