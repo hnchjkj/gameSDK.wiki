@@ -144,3 +144,38 @@ CJAppAuth.shared.onTwitterSignIn()
  * Line 登录
  */
 CJAppAuth.shared.onLineSignIn()
+
+/**
+ * Naver 登录（暂未实现）
+ */
+CJAppAuth.shared.onNaverSignIn()
+
+ /**
+  * 发送邮箱验证码
+  * emailAddress: 邮箱地址
+  * completed: 发送验证码回调，true:表示发送成功，可以做其他的处理
+  */
+CJAppAuth.shared.sendEmailVerifyCode(emailAddress: String, completed: @escaping (Bool) -> Void)
+
+/**
+ * 邮箱登录
+ */
+CJAppAuth.shared.onEmailSignIn(emailAddress: String, code: String)
+```
+
+3、退出登录
+```
+/**
+ * 退出登录
+ * showLoginControllerWhenExit: 是否需要在退出登录成功后回到登录页，默认为true
+ */
+CJAppAuth.shared.onLogout(showLoginControllerWhenExit: Bool = true)
+
+4、注销账号
+```
+/**
+ * 注销账号
+ * showLoginControllerWhenAccountCancellation 是否在注销登录之后弹出登录
+ */
+CJAppAuth.shared.onAccountCancellation(showLoginControllerWhenAccountCancellation: Bool = true)
+```
