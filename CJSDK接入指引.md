@@ -10,11 +10,11 @@ CJService.xcframework    //客服相关的库。支持真机和模拟器
 ## 引入工程
 在主工程的Podfile文件中，先指定podspec文件源：  
 `
-source 'https://github.com/hnchjkj/specs.git'
+source 'https://github.com/hnchjkj/specs.git'  
 source 'https://cdn.cocoapods.org/'
 `
 
 然后pod引入依赖：  
 `
-pod 'CJSDK', '0.0.1'
+pod 'CJSDK', '0.0.1'  
 `
