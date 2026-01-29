@@ -50,6 +50,6 @@ CJCore不直接对接业务层，因此省略
 
 [支付pod CJPayment的使用方法](CJPayment的使用方法)  
 
-[登录pod CJAuth的使用方法]()  
+[登录pod CJAuth的使用方法](CJAuth的使用方法)  
 
-[客服pod CJService的使用方法]()
+[客服pod CJService的使用方法](CJService的使用方法)
