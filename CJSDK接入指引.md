@@ -13,8 +13,8 @@ CJService.xcframework    //客服相关的库。支持真机和模拟器
 ## 2、引入工程
 在主工程的Podfile文件中，先指定podspec文件源：  
 ```
-source 'https://github.com/hnchjkj/specs.git'  
-source 'https://cdn.cocoapods.org/'
+source 'https://github.com/hnchjkj/specs.git'  // CJSDK的podspec文件存放路径，必须指定，否则找不到下载路径
+source 'https://cdn.cocoapods.org/'            // 由于指定了非官方的source，这里必须加上官方的source，否则不能正常下载第三方pod库
 ```
 
 然后pod引入依赖：  
@@ -28,5 +28,25 @@ pod 'CJSDK/CJPayment', 'latest version'
 ```
 接入方可参照章节[写在开头](#1写在开头)对各子pod的说明，根据需求自行选择需要的pod引入工程
 
+## 3、初始化
+每个pod都需要单独初始化。
+
+在- (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(nullable NSDictionary<UIApplicationLaunchOptionsKey, id> *)launchOptions 方法内初始化SDK：
+
+下面以swift代码为例示范：
+```
+    func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplicationLaunchOptionsKey: Any]?) -> Bool {
+        try? CJAppCore.register(appkey: "你的appkey", appSecret: "你的appSecret")  // 初始化CJCore
+        CJPayManager.initialize() // 初始化CJPayment
+        CJAppAuth.setup()   // 初始化CJAuth
+        return true
+    }
+```
+
 ## 如何使用
-每个pod
+CJCore不直接对接业务层，因此省略
+
+其他三个子pod的使用请分别查看各自的文档说明
+[支付pod CJPayment的使用方法]()
+[登录pod CJAuth的使用方法]()
+[客服pod CJService的使用方法]()
