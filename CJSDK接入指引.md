@@ -53,3 +53,19 @@ CJCore不直接对接业务层，因此省略
 [登录pod CJAuth的使用方法](CJAuth的使用方法)  
 
 [客服pod CJService的使用方法](CJService的使用方法)
+
+## 多语言支持
+目前SDK仅支持简体中文和英文。如还需支持其他语言，可联系我方。
+同时上层App应用内的info.plist文件中CFBundleLocalizations必须添加相应的语言支持
+
+下面配置是App工程中添加的简体中文和英文的支持
+```
+<key>CFBundleLocalizations</key>
+<array>
+    <string>en</string>
+    <string>zh_CN</string>
+</array>
+```
+
+## 调试打印输出
+
