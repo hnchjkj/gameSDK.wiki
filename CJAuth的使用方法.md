@@ -170,6 +170,7 @@ CJAppAuth.shared.onEmailSignIn(emailAddress: String, code: String)
  * showLoginControllerWhenExit: 是否需要在退出登录成功后回到登录页，默认为true
  */
 CJAppAuth.shared.onLogout(showLoginControllerWhenExit: Bool = true)
+```
 
 4、注销账号
 ```
