@@ -43,7 +43,7 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 }
 ```
 
-## 如何使用
+## 4、如何使用
 CJCore不直接对接业务层，因此省略
 
 其他三个子pod的使用请分别查看各自的文档说明
