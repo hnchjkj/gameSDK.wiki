@@ -1,6 +1,6 @@
 ## 写在开头
-本文档是针对iOS端游戏SDK（CJSDK）的说明。
-CJSDK是以二进制pod形式分发的动态库，内部包含四个子库：
+本文档是针对iOS端游戏SDK（CJSDK）的说明。  
+CJSDK是以二进制pod形式分发的动态库，内部包含四个子库：  
 CJCore.xcframework       //核心库，其他三个子库都必须依赖它，工程中必须引入。支持真机和模拟器
 CJAuth.xcframework       //登录相关的库。仅支持真机
 CJPayment.xcframework    //支付相关的库。支持真机和模拟器
