@@ -47,6 +47,9 @@ pod 'CJSDK/CJPayment', 'latest version'
 CJCore不直接对接业务层，因此省略
 
 其他三个子pod的使用请分别查看各自的文档说明
-[支付pod CJPayment的使用方法]()
-[登录pod CJAuth的使用方法]()
+
+[支付pod CJPayment的使用方法]()  
+
+[登录pod CJAuth的使用方法]()  
+
 [客服pod CJService的使用方法]()
