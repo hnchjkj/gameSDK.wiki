@@ -119,3 +119,28 @@ CJAppAuth.shared.showLoginController()
 ```
 2、如果不依赖登录页也可以自定义页面去实现页面并调用对应的登录方法
 
+```
+/**
+ * 游客登录
+ */
+CJAppAuth.shared.onGuestSignIn()
+
+/**
+ * Apple登录
+ */
+CJAppAuth.shared.onAppleSignIn()
+
+/**
+ * Facebook 登录
+ */
+CJAppAuth.shared.onFacebookSignIn()
+
+/**
+ * Twitter 登录
+ */
+CJAppAuth.shared.onTwitterSignIn()
+
+/**
+ * Line 登录
+ */
+CJAppAuth.shared.onLineSignIn()
