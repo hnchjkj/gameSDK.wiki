@@ -66,7 +66,7 @@
 	</array>
 ```
 2.下载 GoogleService-Info.plist 拖到项目中
-## 二、CJAuth使用
+## 二、如何使用
 ```
  1、初始化CJAuth
  func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
