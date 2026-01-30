@@ -3,6 +3,11 @@
 
 ## 一、Xcode 配置
 1.Info.plist加入以下配置
+其中：
+1.twitterkit-`vHF0YRLYA6fIDi1ErshHLWFXM`为推特申请的appid
+2.fb`1513446606408426`为Facebook对应的appid
+3.app-1-477302354972-ios-ef36486e371b289dc05bd9为GoogleService-Info.plist的客户端ID
+4. naver`xJf6CB2Jcng89la4Uycd`为naver平台对应的appid
 ```
 <key>LSApplicationQueriesSchemes</key>
   <array>
@@ -66,6 +71,10 @@
 	</array>
 ```
 2.下载 GoogleService-Info.plist 拖到项目中
+3.如果项目本身没有添加Universal link,则在Xcode-> Signing & Capabilities 中新增Associated Domains,并添加
+```
+applinks:cjtest.cc
+```
 ## 二、如何使用
 ```
  1、初始化CJAuth
