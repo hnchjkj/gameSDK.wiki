@@ -5,26 +5,31 @@
    需要在CJCore初始化成功之后调用  CJAuthSdk.init(mSdkLoginStateListener)
    需要在载体的Activity中创建一个监听器，用于监听登录，登出，注销 回调
     private val mSdkLoginStateListener = object : SdkLoginStateListener {
+        
+//登录成功
         override fun onLoginSuccess(loginResult: LoginResp) {
             ToastUtils.showShort(getString(com.hacj.sdk.login.R.string.login_success))
         }
-
+//登录失败
         override fun onLoginFailed(code: Int, msg: String?) {
             ToastUtils.showShort("${getString(com.hacj.sdk.login.R.string.login_failed)}：${code} : ${msg}")
         }
-
+// 登出成功
         override fun onLoginOutSuccess() {
             ToastUtils.showShort("退出登录")
         }
 
+// 登出失败
         override fun onLoginOutOnFailed(code: Int, msg: String?) {
             ToastUtils.showShort("${getString(com.hacj.sdk.login.R.string.login_failed)}：${code} : ${msg}")
         }
 
+// 注销成功
         override fun onDeactivateAccountSuccess() {
 
         }
 
+//注销失败
         override fun oneDactivateAccountFailed(code: Int, msg: String?) {
             super.oneDactivateAccountFailed(code, msg)
         }
