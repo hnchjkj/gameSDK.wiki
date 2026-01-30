@@ -10,6 +10,10 @@ CJService.xcframework    //客服相关的库。支持真机和模拟器
 ```
 上面四个子库，CJAuth.xcframework、CJPayment.xcframework、CJService.xcframework彼此独立，但都依赖CJCore.xcframework  
 
+SDK对环境配置要求：
+1、最低支持的iOS系统版本：iOS13.0
+2、Swift版本5.0
+
 ## 2、引入工程
 在主工程的Podfile文件中，先指定podspec文件源：  
 ```
