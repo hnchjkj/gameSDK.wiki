@@ -112,7 +112,7 @@ extension AppDelegate: CJAuthResultDelegate {
     }
 }
 ```
-## 三、登录弹出并调用第三方登录方式，登录弹窗方式为**Present**
+## 三、展示登录页面（方式为**Present**）
 1、如果在setup方法没有设置showLoginAfterInitialization = true,则需要主动去调用showLoginController()来弹出登录页面
 ```
 CJAppAuth.shared.showLoginController()
