@@ -13,6 +13,7 @@ CJService.xcframework    //客服相关的库。支持真机和模拟器
 SDK对环境配置要求：  
 1、最低支持的iOS系统版本：iOS13.0  
 2、Swift版本5.0  
+3、Xcode Version 16.4 (16F6)  
 
 ## 2、引入工程
 在主工程的Podfile文件中，先指定podspec文件源：  
