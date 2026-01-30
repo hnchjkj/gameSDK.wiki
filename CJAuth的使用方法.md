@@ -92,7 +92,7 @@
 3、协议回调监听如示例所示：
 extension AppDelegate: CJAuthResultDelegate {
     func accountCancellationSuccess() {
-        CJLogger.logVerbose("实现自己的业务逻辑")
+        CJLogger.logVerbose("注销成功")
     }
 
     func loginFailure(reason: String) {
