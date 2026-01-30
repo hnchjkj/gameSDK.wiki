@@ -1,7 +1,7 @@
-# CJ SDK Android 接入文档
+# CJSdk Android 接入文档
 
 ## 1、写在开头
-本文档将向您说明 **Android 端 SDK** 的接入方式及使用说明。
+本文档将向您说明 **Android 端 CJSdk** 的接入方式及使用说明。
 
 ### 相关库清单
 ```text
@@ -18,7 +18,7 @@ cj-sdk-service    // 客服库，按需引用（依赖登录库）
 CJSdk 通过 **本地 AAR** 形式进行引用，请按需下载对应 SDK 并添加至工程。
 
 ### 2.1 添加 AAR 文件
-将 SDK 的 `.aar` 文件拷贝至 `app/libs/` 目录。
+将需要的 `.aar` 文件拷贝至 `app/libs/` 目录。
 
 ### 2.2 Gradle 配置
 在 `app/build.gradle` 中添加如下配置：
@@ -51,7 +51,7 @@ class App : Application() {
 
     private val mSdkCoreStateListener = object : SdkCoreStateListener {
         override fun onInitSuccess() {
-            // TODO 请务必在Core库初始化成功回调中初始化其他模块
+            // TODO 请务必在Core库初始化成功回调中初始化其他模块，具体请查看相关文档
 
         }
 
