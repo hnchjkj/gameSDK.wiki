@@ -1,6 +1,22 @@
 ## 1、前提
 阅读本文之前，请先确保已经阅读[CJSDK接入指引](CJSDK接入指引)并按照其要求执行操作。
 
+## 2、初始化
+在- (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(nullable NSDictionary<UIApplicationLaunchOptionsKey, id> *)launchOptions 方法内完成初始化CJPayment：
+
+下面以swift代码为例示范：
+```
+func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplicationLaunchOptionsKey: Any]?) -> Bool {
+    // 初始化CJCore
+    try? CJAppCore.register(appkey: "你的appkey", appSecret: "你的appSecret")  
+    // 初始化CJPayment
+    CJPayManager.initialize() 
+    ...其他初始化
+  
+    return true
+}
+```
+
 ## 2、使用方法
 支付模块内部提供苹果原生支付、第三方支付，上层应用可通过参数来配置使用苹果原生支付还是第三方支付。
 
