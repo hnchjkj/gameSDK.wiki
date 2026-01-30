@@ -6,3 +6,8 @@ info.plist中加入相册权限
 <key>NSPhotoLibraryUsageDescription</key>
 <string>App需要访问相册用于反馈内容</string>
 ```
+## 二、如何使用
+1.调用该方式时，弹出方式为Present
+```
+CJAppService.showCustomerServicePage()
+```
