@@ -41,9 +41,12 @@ pod 'CJSDK/CJPayment', 'latest version'
 下面以swift代码为例示范：
 ```
 func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplicationLaunchOptionsKey: Any]?) -> Bool {
-    try? CJAppCore.register(appkey: "你的appkey", appSecret: "你的appSecret")  // 初始化CJCore
-    CJPayManager.initialize() // 初始化CJPayment
-    CJAppAuth.setup()   // 初始化CJAuth
+    // 初始化CJCore
+    try? CJAppCore.register(appkey: "你的appkey", appSecret: "你的appSecret")  
+    // 初始化CJPayment
+    // CJPayManager.initialize() 
+    // 初始化CJAuth
+    // CJAppAuth.setup()    
     return true
 }
 ```
