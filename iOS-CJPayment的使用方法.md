@@ -1,5 +1,5 @@
 ## 1、前提
-阅读本文之前，请先确保已经阅读[CJSDK接入指引](CJSDK接入指引)并按照其要求执行操作。
+阅读本文之前，请先确保已经阅读[CJSDK接入指引](iOS-CJSDK接入指引)并按照其要求执行操作。
 
 ## 2、初始化
 在- (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(nullable NSDictionary<UIApplicationLaunchOptionsKey, id> *)launchOptions 方法内完成CJPayment初始化：
