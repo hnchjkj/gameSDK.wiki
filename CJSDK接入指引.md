@@ -10,12 +10,12 @@ CJService.xcframework    //客服相关的库。支持真机和模拟器
 ```
 上面四个子库，CJAuth.xcframework、CJPayment.xcframework、CJService.xcframework彼此独立，但都依赖CJCore.xcframework  
 
-SDK对环境配置要求：  
+## 2、SDK对环境配置要求：  
 1、最低支持的iOS系统版本：iOS13.0  
 2、Swift版本5.0  
 3、Xcode Version 16.4 (16F6)  
 
-## 2、引入工程
+## 3、引入工程
 在主工程的Podfile文件中，先指定podspec文件源：  
 ```
 source 'https://github.com/hnchjkj/specs.git'  // CJSDK的podspec文件存放路径，必须指定，否则找不到下载路径
@@ -33,7 +33,7 @@ pod 'CJSDK/CJPayment', 'latest version'
 ```
 接入方可参照章节[写在开头](#1写在开头)对各子pod的说明，根据需求自行选择需要的pod引入工程
 
-## 3、初始化
+## 4、初始化
 每个pod都需要单独初始化。
 
 在- (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(nullable NSDictionary<UIApplicationLaunchOptionsKey, id> *)launchOptions 方法内初始化SDK：
@@ -48,7 +48,7 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 }
 ```
 
-## 4、如何使用
+## 5、如何使用
 CJCore不直接对接业务层，因此省略
 
 其他三个子pod的使用请分别查看各自的文档说明
@@ -59,7 +59,7 @@ CJCore不直接对接业务层，因此省略
 
 [客服pod CJService的使用方法](CJService的使用方法)
 
-## 5、多语言支持
+## 6、多语言支持
 目前SDK仅支持简体中文和英文。如还需支持其他语言，可联系我方。
 同时上层App应用内的info.plist文件中CFBundleLocalizations必须添加相应的语言支持
 
@@ -72,7 +72,7 @@ CJCore不直接对接业务层，因此省略
 </array>
 ```
 
-## 6、调试打印输出
+## 7、调试打印输出
 CJCore的初始化方法，有一个配置参数，可以关闭/开启SDK日志输出：
 ```
  public static func register(appkey: String,
