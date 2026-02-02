@@ -24,12 +24,12 @@ source 'https://cdn.cocoapods.org/'            // 由于指定了非官方的sou
 
 然后pod引入依赖：  
 ```
-pod 'CJSDK', 'latest version'  
+pod 'CJSDK', '0.0.2'  
 ```
 这会将CJSDK下的四个子pod全部引入到工程项目中。如果只需要部分功能，比如登录和支付，可按如下引入：
 ```
-pod 'CJSDK/CJAuth', 'latest version'  
-pod 'CJSDK/CJPayment', 'latest version'  
+pod 'CJSDK/CJAuth', '0.0.2'  
+pod 'CJSDK/CJPayment', '0.0.2'  
 ```
 接入方可参照章节[写在开头](#1写在开头)对各子pod的说明，根据需求自行选择需要的pod引入工程
 
